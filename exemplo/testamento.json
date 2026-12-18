@@ -1,0 +1,14 @@
+{
+ "propertyValue": 650000,
+ "bankValue": 180000,
+ "vehicleValue": 90000,
+ "otherValue": 40000,
+ "totalAssets": 9,
+ "assetsWithDocuments": 6,
+ "beneficiariesNamed": 3,
+ "dependents": 2,
+ "hasGuardian": true,
+ "hasExecutor": false,
+ "hasDigitalWishes": false,
+ "hasFuneralWishes": true
+}
